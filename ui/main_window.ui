@@ -1,0 +1,666 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1100</width>
+    <height>720</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* 韓系極簡奶油白主題 (Korean Minimalist Cream Theme) */
+QMainWindow, QWidget {
+    background-color: #F8F7F4;
+    color: #3A3835;
+    font-family: &quot;Microsoft JhengHei UI&quot;, &quot;Segoe UI&quot;, sans-serif;
+    font-size: 14px;
+}
+
+/* 分頁容器與極簡圓角分頁標籤 */
+QTabWidget::pane {
+    border: 1px solid #EAE6DF;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 12px;
+}
+
+QTabBar::tab {
+    background-color: #EFECE6;
+    color: #7A756D;
+    padding: 10px 24px;
+    margin-right: 8px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    font-weight: bold;
+}
+
+QTabBar::tab:selected {
+    background-color: #FFFFFF;
+    color: #3A3835;
+    border: 1px solid #EAE6DF;
+    border-bottom: none;
+}
+
+/* 韓系鼠尾草綠按鈕 */
+QPushButton {
+    background-color: #7C9A82;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #6A8870;
+}
+
+QPushButton:pressed {
+    background-color: #59755E;
+}
+
+/* 乾淨的輸入框與下拉選單 */
+QLineEdit, QComboBox, QSpinBox, QDoubleSpinBox, QDateEdit {
+    background-color: #FAF9F6;
+    border: 1px solid #E2DDD5;
+    border-radius: 8px;
+    padding: 6px 10px;
+    color: #3A3835;
+}
+
+QLineEdit:focus, QComboBox:focus {
+    border: 1.5px solid #7C9A82;
+    background-color: #FFFFFF;
+}
+
+/* 表格美化 */
+QTableWidget {
+    background-color: #FFFFFF;
+    border: 1px solid #EAE6DF;
+    border-radius: 12px;
+    gridline-color: #F2EFE9;
+}
+
+QHeaderView::section {
+    background-color: #F4F1EA;
+    color: #5C5852;
+    padding: 8px;
+    border: none;
+    font-weight: bold;
+}
+
+/* 跳級預警進度條 */
+QProgressBar {
+    background-color: #EFECE6;
+    border: none;
+    border-radius: 10px;
+    height: 18px;
+    text-align: center;
+    color: #3A3835;
+    font-weight: bold;
+}
+
+QProgressBar::chunk {
+    background-color: #8FA893;
+    border-radius: 10px;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout_8">
+    <item>
+     <widget class="QStackedWidget" name="stackedWidget">
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <widget class="QWidget" name="page_home">
+       <property name="styleSheet">
+        <string notr="true">QWidget#page_home {
+    border-image: url(assets/home_bg.jpg) 0 0 0 0 stretch stretch;
+}
+
+QFrame#frame_welcome {
+    background-color: rgba(251, 249, 245, 0.88);
+    border-radius: 20px;
+    border: 1px solid #E6E0D6;
+    padding: 30px;
+}</string>
+       </property>
+       <layout class="QGridLayout" name="gridLayout">
+        <item row="0" column="1">
+         <spacer name="verticalSpacer">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>195</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item row="1" column="0">
+         <spacer name="horizontalSpacer">
+          <property name="orientation">
+           <enum>Qt::Horizontal</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>258</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item row="2" column="2">
+         <spacer name="horizontalSpacer_2">
+          <property name="orientation">
+           <enum>Qt::Horizontal</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>258</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item row="3" column="1">
+         <spacer name="verticalSpacer_2">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>194</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item row="1" column="1" rowspan="2">
+         <widget class="QFrame" name="frame_welcome">
+          <property name="minimumSize">
+           <size>
+            <width>520</width>
+            <height>220</height>
+           </size>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_11">
+           <item>
+            <widget class="QLabel" name="label_6">
+             <property name="styleSheet">
+              <string notr="true">font-family: &quot;Microsoft JhengHei UI&quot;, sans-serif;
+font-size: 24px;
+font-weight: bold;
+color: #2C2E2B;
+qproperty-alignment: AlignCenter;</string>
+             </property>
+             <property name="text">
+              <string>智慧家庭用電管理系統</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="label_7">
+             <property name="styleSheet">
+              <string notr="true">font-family: &quot;Segoe UI&quot;, sans-serif;
+font-size: 13px;
+letter-spacing: 2px;
+color: #6E766C;
+qproperty-alignment: AlignCenter;</string>
+             </property>
+             <property name="text">
+              <string>Smart Home Energy Management</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btn_enter_app">
+             <property name="styleSheet">
+              <string notr="true">font-family: &quot;Microsoft JhengHei UI&quot;, sans-serif;
+font-size: 15px;
+font-weight: bold;
+padding: 12px;</string>
+             </property>
+             <property name="text">
+              <string>開始管理用電</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="page_2">
+       <layout class="QVBoxLayout" name="verticalLayout_10">
+        <item>
+         <widget class="QTabWidget" name="tabWidget">
+          <property name="currentIndex">
+           <number>0</number>
+          </property>
+          <widget class="QWidget" name="tab">
+           <attribute name="title">
+            <string>總覽儀表板</string>
+           </attribute>
+           <layout class="QVBoxLayout" name="verticalLayout_5">
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout">
+              <item>
+               <widget class="QFrame" name="frame">
+                <property name="frameShape">
+                 <enum>QFrame::StyledPanel</enum>
+                </property>
+                <property name="frameShadow">
+                 <enum>QFrame::Raised</enum>
+                </property>
+                <layout class="QVBoxLayout" name="verticalLayout_2">
+                 <item>
+                  <widget class="QLabel" name="label">
+                   <property name="text">
+                    <string>本月累積度數</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QLabel" name="lbl_total_kwh">
+                   <property name="text">
+                    <string>0.0 kWh</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item>
+               <widget class="QFrame" name="frame_2">
+                <property name="frameShape">
+                 <enum>QFrame::StyledPanel</enum>
+                </property>
+                <property name="frameShadow">
+                 <enum>QFrame::Raised</enum>
+                </property>
+                <layout class="QVBoxLayout" name="verticalLayout_3">
+                 <item>
+                  <widget class="QLabel" name="label_3">
+                   <property name="text">
+                    <string>預估本月電費</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QLabel" name="lbl_total_cost">
+                   <property name="text">
+                    <string>$ 0</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item>
+               <widget class="QFrame" name="frame_3">
+                <property name="frameShape">
+                 <enum>QFrame::StyledPanel</enum>
+                </property>
+                <property name="frameShadow">
+                 <enum>QFrame::Raised</enum>
+                </property>
+                <layout class="QVBoxLayout" name="verticalLayout_4">
+                 <item>
+                  <widget class="QLabel" name="label_5">
+                   <property name="text">
+                    <string>目前即時功率</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QLabel" name="lbl_live_watt">
+                   <property name="text">
+                    <string>0 W</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_2">
+              <item>
+               <widget class="QProgressBar" name="progress_tier">
+                <property name="value">
+                 <number>24</number>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="lbl_alert_status">
+                <property name="text">
+                 <string>正常用電中</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_3">
+              <item>
+               <widget class="QPushButton" name="btn_scene_home">
+                <property name="text">
+                 <string>居家模式</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btn_scene_away">
+                <property name="text">
+                 <string>外出節能模式</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btn_scene_sleep">
+                <property name="text">
+                 <string>睡眠模式</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <widget class="QWidget" name="widget_dashboard_chart" native="true"/>
+            </item>
+           </layout>
+          </widget>
+          <widget class="QWidget" name="tab_3">
+           <attribute name="title">
+            <string>家電紀錄管理</string>
+           </attribute>
+           <layout class="QVBoxLayout" name="verticalLayout_6">
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_4">
+              <item>
+               <widget class="QDateEdit" name="date_record"/>
+              </item>
+              <item>
+               <widget class="QComboBox" name="combo_room">
+                <item>
+                 <property name="text">
+                  <string>客廳</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>臥室</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>廚房</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>浴室</string>
+                 </property>
+                </item>
+               </widget>
+              </item>
+              <item>
+               <widget class="QComboBox" name="combo_appliance">
+                <item>
+                 <property name="text">
+                  <string>變頻冷氣</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>吹風機</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>電熱水瓶</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>冰箱</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>電視</string>
+                 </property>
+                </item>
+               </widget>
+              </item>
+              <item>
+               <widget class="QSpinBox" name="spin_watt">
+                <property name="maximum">
+                 <number>5000</number>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QDoubleSpinBox" name="spin_hours">
+                <property name="maximum">
+                 <double>24.000000000000000</double>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="chk_standby">
+                <property name="text">
+                 <string>純待機</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btn_add_record">
+                <property name="text">
+                 <string>新增紀錄</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_5">
+              <item>
+               <widget class="QPushButton" name="btn_delete_record">
+                <property name="text">
+                 <string>刪除選取</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btn_undo_record">
+                <property name="text">
+                 <string>復原 (Ctrl+Z)</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <widget class="QTableWidget" name="table_records"/>
+            </item>
+           </layout>
+          </widget>
+          <widget class="QWidget" name="tab_4">
+           <attribute name="title">
+            <string>電費試算與排行</string>
+           </attribute>
+           <layout class="QVBoxLayout" name="verticalLayout_7">
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_6">
+              <item>
+               <widget class="QLabel" name="label_2">
+                <property name="text">
+                 <string>選擇電價方案：</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QComboBox" name="combo_tariff">
+                <item>
+                 <property name="text">
+                  <string>台電累進電價 (夏季)</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>時間電價 (尖離峰)</string>
+                 </property>
+                </item>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btn_calc_bill">
+                <property name="text">
+                 <string>重新計算電費</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="lbl_bill_summary">
+                <property name="text">
+                 <string>本月預估總電費：$ 0</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <widget class="QTableWidget" name="table_ranking">
+              <column>
+               <property name="text">
+                <string>New Column</string>
+               </property>
+              </column>
+              <column>
+               <property name="text">
+                <string>排名</string>
+               </property>
+              </column>
+              <column>
+               <property name="text">
+                <string>家電名稱</string>
+               </property>
+              </column>
+              <column>
+               <property name="text">
+                <string>預估電費 ($)</string>
+               </property>
+              </column>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+          <widget class="QWidget" name="tab_2">
+           <attribute name="title">
+            <string>省電模擬器</string>
+           </attribute>
+           <layout class="QVBoxLayout" name="verticalLayout_9">
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_7">
+              <item>
+               <widget class="QLabel" name="label_4">
+                <property name="text">
+                 <string>冷氣調高幾度：</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QSlider" name="slider_ac_temp">
+                <property name="maximum">
+                 <number>5</number>
+                </property>
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="lbl_ac_temp_val">
+                <property name="text">
+                 <string>+ 0 °C</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="chk_unplug_standby">
+                <property name="text">
+                 <string>拔除待機插頭</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <widget class="QFrame" name="frame_sim_result">
+              <property name="frameShape">
+               <enum>QFrame::StyledPanel</enum>
+              </property>
+              <property name="frameShadow">
+               <enum>QFrame::Raised</enum>
+              </property>
+              <layout class="QVBoxLayout" name="verticalLayout_8">
+               <item>
+                <widget class="QLabel" name="lbl_sim_saved_money">
+                 <property name="text">
+                  <string>每月預估可省下電費：$ 0</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="lbl_sim_saved_co2">
+                 <property name="text">
+                  <string>每月預估減少碳排：0.0 kg CO₂</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1100</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
