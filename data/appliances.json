@@ -1,0 +1,77 @@
+[
+    {
+        "name": "變頻冷氣",
+        "watt": 800,
+        "category": "空調"
+    },
+    {
+        "name": "一般冷氣",
+        "watt": 1200,
+        "category": "空調"
+    },
+    {
+        "name": "電風扇",
+        "watt": 50,
+        "category": "生活家電"
+    },
+    {
+        "name": "電視",
+        "watt": 120,
+        "category": "影音設備"
+    },
+    {
+        "name": "冰箱",
+        "watt": 150,
+        "category": "廚房家電"
+    },
+    {
+        "name": "微波爐",
+        "watt": 1000,
+        "category": "廚房家電"
+    },
+    {
+        "name": "電鍋",
+        "watt": 700,
+        "category": "廚房家電"
+    },
+    {
+        "name": "吹風機",
+        "watt": 1200,
+        "category": "生活家電"
+    },
+    {
+        "name": "洗衣機",
+        "watt": 500,
+        "category": "生活家電"
+    },
+    {
+        "name": "桌上型電腦",
+        "watt": 300,
+        "category": "資訊設備"
+    },
+    {
+        "name": "筆記型電腦",
+        "watt": 65,
+        "category": "資訊設備"
+    },
+    {
+        "name": "手機充電器",
+        "watt": 10,
+        "category": "資訊設備"
+    },
+    {
+        "name": "除濕機",
+        "watt": 300,
+        "category": "生活家電"
+    },
+    {
+        "name": "電熱水壺",
+        "watt": 1000,
+        "category": "廚房家電"
+    },
+    {
+        "name": "檯燈",
+        "watt": 10,
+        "category": "照明設備"
+    }
+]
