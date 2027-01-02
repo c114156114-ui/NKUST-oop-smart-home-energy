@@ -29,7 +29,9 @@ python main.py
 ```
 
 
-##三、 專案架構說明
+## 三、 專案架構說明
+
+```text
 NKUST-oop-smart-home-energy/
 ├── main.py                  # 主程式啟動入口
 ├── ui/                      # 視圖層：Qt Designer 介面檔與樣式設定
@@ -38,10 +40,11 @@ NKUST-oop-smart-home-energy/
 ├── controllers/             # 控制層：事件處理、圖表繪製與警報控制
 ├── data/                    # 預設家電資料與本機 SQLite 資料庫
 └── assets/                  # 系統圖片與圖示資源
+```
 
 
 
-##四、 物件導向設計與關鍵語法實作
+## 四、 物件導向設計與關鍵語法實作
 ### 1. 三大 GoF 設計模式
 工廠模式（Factory Pattern）：建立 ApplianceFactory 類別，依據使用者選擇的家電類型（冷氣、冰箱、除濕機等），自動實例化對應物件並帶入預設額定功率。
 
