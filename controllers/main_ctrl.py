@@ -1,4 +1,3 @@
-
 from collections import defaultdict
 
 from PyQt6.QtCore import QTimer
@@ -392,6 +391,10 @@ class MainController:
             f"${total_cost:.2f}"
         )
 
+        # 動態更新累積用電進度條（以 500 度門檻為 100%）
+        progress_val = min(int((total_kwh / 500.0) * 100), 100)
+        self.ui.progress_tier.setValue(progress_val)
+
         # 更新家電用電排行
         ranking = self.analyzer.top_three(
             records
@@ -493,7 +496,6 @@ class MainController:
         )
 
     # 節能模擬
-
     def update_simulation(self):
 
         records = self.db.get_records()
@@ -535,7 +537,6 @@ class MainController:
         )
 
     # 情境模式切換
-
     def change_scene(self, scene):
 
         records = self.db.get_records()
@@ -567,7 +568,6 @@ class MainController:
         )
 
     # 更新用電圖表
-
     def update_charts(self):
 
         records = self.db.get_records()
@@ -603,7 +603,6 @@ class MainController:
         ]
 
         # 排除零用電家電，避免圓餅圖出現無效比例
-
         positive_appliances = {
 
             name: value
@@ -639,7 +638,6 @@ class MainController:
         )
 
     # 更新即時功率及用電警報
-
     def update_live_power(self):
 
         records = self.db.get_records()
@@ -651,7 +649,6 @@ class MainController:
         )
 
         # 以紀錄中的家電功率總和模擬即時功率
-
         current_watt = sum(
 
             record["watt"]
@@ -669,7 +666,6 @@ class MainController:
         )
 
         # 檢查是否超過警報門檻
-
         is_over_limit = (
 
             total_kwh >= self.alert.energy_limit
