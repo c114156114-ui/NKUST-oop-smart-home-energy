@@ -38,6 +38,11 @@ class UIAlertObserver:
         self.ui.lbl_alert_status.setText(
             f"⚠️ {message}"
         )
+        QMessageBox.warning(
+            None,
+            "用電超標警報",
+            f"⚠️ {message}\n系統已自動觸發模擬斷電保護！"
+        )
 
 
 class MainController:
