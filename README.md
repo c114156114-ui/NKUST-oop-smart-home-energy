@@ -26,6 +26,7 @@ pip install PyQt6 matplotlib
 
 # 2. 執行主程式（啟動入口：if __name__ == "__main__":）
 python main.py
+```
 
 
 ##三、 專案架構說明
